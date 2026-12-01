@@ -1,0 +1,20 @@
+<!doctype html><!-- 宣告 HTML5 文件 -->
+<html lang="zh-Hant"><!-- 設定繁體中文語言 -->
+<head><!-- 開始網頁設定 -->
+<meta charset="utf-8"><!-- 設定文字編碼 -->
+<meta name="viewport" content="width=device-width,initial-scale=1"><!-- 支援響應式畫面 -->
+<title>島嶼小鎮漫遊</title><!-- 設定網頁標題 -->
+<style>/* 設定網頁樣式 */
+body{margin:0;overflow:hidden;background:#91cbd4;font-family:system-ui,sans-serif} /* 設定全螢幕背景 */
+canvas{display:block} /* 移除畫布底部空隙 */
+header{position:fixed;top:14px;left:14px;background:#fffffff0;padding:14px 22px;border-radius:16px;color:#34454a;pointer-events:none} /* 設定資訊面板 */
+footer{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);color:#365b64;background:#ffffffbb;border-radius:20px;padding:8px 15px;white-space:nowrap;font-size:12px;pointer-events:none} /* 設定操作提示 */
+</style><!-- 結束樣式 -->
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script><!-- 設定 Three.js 模組來源 -->
+</head><!-- 結束網頁設定 -->
+<body><!-- 開始網頁內容 -->
+<header><strong>島嶼小鎮漫遊</strong><br><small>三座島嶼・慢活日常</small></header><!-- 顯示小鎮名稱 -->
+<footer>左鍵旋轉 360°｜滾輪縮放｜右鍵平移</footer><!-- 顯示滑鼠操作提示 -->
+<script type="module" src="./sketch.js"></script><!-- 載入主程式 -->
+</body><!-- 結束網頁內容 -->
+</html><!-- 結束文件 -->
